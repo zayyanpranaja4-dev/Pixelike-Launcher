@@ -2,15 +2,18 @@
 
 A Pixel-inspired Android launcher with a Material 3 Expressive style.
 
-> **Early beta (0.0.0.1b):** bugs may occur.
+> **Early beta (0.0.0.3b):** bugs may occur.
 
 ## Features
 
-- First-run setup
-- Three animation presets
-- App launch and home return animations
-- Black-and-blue wallpapers inside the launcher, with zoom in/out and automatic switching
-- Adjustable grid columns and icon size
+- Step-by-step first-run setup
+- Swipeable home pages, dock, and app drawer with search
+- Drag and drop, custom folders, and automatic category folders
+- Widget page
+- Animation presets with adjustable duration, delay, and preview
+- Your own wallpaper, with a visual zoom effect for photos picked in Pixelike
+- Adjustable grid, icon size, and app labels
+- Indonesian and English, automatic or manual
 - In-app updates, with the option to update later
 
 ## Installation
@@ -21,14 +24,16 @@ Requires Android 8.0 or newer.
 2. Allow installation from your browser or file manager if asked.
 3. Press the Home button and choose Pixelike as your launcher.
 
-The app interface is currently in Indonesian.
+## Usage
 
-## Planned
+- Long-press the wallpaper for wallpaper, widgets, and settings.
+- Swipe up to open the app drawer.
+- Drag an icon onto the center of another to create a folder.
 
-- Custom lock screen
-- App drawer and folders
-- Dock
-- More presets and customization
+## Known limitations
+
+- Icons cannot be dragged between pages or into the dock.
+- Zoom does not apply to the regular phone wallpaper.
 
 ## Versioning
 
