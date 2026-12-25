@@ -1,43 +1,42 @@
 # Pixelike Launcher
 
-A Pixel-inspired Android launcher with a Material 3 Expressive style.
+A Pixel-inspired Android launcher with a Material 3 Expressive style and plenty of animations.
 
-> **Early beta (0.0.0.3b):** bugs may occur.
+> **Early beta (0.0.0.4b):** bugs may occur.
 
 ## Features
 
 - Step-by-step first-run setup
-- Swipeable home pages, dock, and app drawer with search
+- Home pages, dock, and app drawer with search
 - Drag and drop, custom folders, and automatic category folders
-- Widget page
-- Animation presets with adjustable duration, delay, and preview
+- Widgets and hidden apps
+- Five accent colors, four icon shapes, and three look presets
+- Page transitions and adjustable app animations
+- Date and greeting, notification dots, and swipe down for notifications
 - Your own wallpaper, with a visual zoom effect for photos picked in Pixelike
-- Adjustable grid, icon size, and app labels
-- Indonesian and English, automatic or manual
-- In-app updates, with the option to update later
+- Backup and restore through the clipboard
+- Indonesian and English
+- In-app updates
 
 ## Installation
 
 Requires Android 8.0 or newer.
 
 1. Download the APK from the [Releases](../../releases) page.
-2. Allow installation from your browser or file manager if asked.
-3. Press the Home button and choose Pixelike as your launcher.
+2. Allow installation if asked.
+3. Press the Home button and choose Pixelike.
 
 ## Usage
 
 - Long-press the wallpaper for wallpaper, widgets, and settings.
-- Swipe up to open the app drawer.
-- Drag an icon onto the center of another to create a folder.
+- Swipe up for the app drawer, or down for notifications.
+- Drag an icon onto another to create a folder.
+- Drag an icon to the bottom to add it to the dock, or to the screen edge to move it to another page.
 
 ## Known limitations
 
-- Icons cannot be dragged between pages or into the dock.
+- Icon packs, themed icons, and weather are not available yet.
 - Zoom does not apply to the regular phone wallpaper.
-
-## Versioning
-
-Beta builds use `0.0.0.xb`. Stable releases start at `1.0.0` (major.feature.fix).
 
 ## Credits
 
